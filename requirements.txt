@@ -1,0 +1,4 @@
+nbstripout
+jupyter
+ipykernel
+ipywidgets
