@@ -2,6 +2,7 @@ nbstripout
 jupyter
 ipykernel
 ipywidgets
+matplotlib
 gymnasium[classic-control]
 torch
 tqdm
