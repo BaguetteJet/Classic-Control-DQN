@@ -6,4 +6,5 @@ matplotlib
 gymnasium[classic-control]
 torch
 tqdm
+numpy
 pandas
