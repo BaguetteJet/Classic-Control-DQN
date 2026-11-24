@@ -3,3 +3,6 @@ https://gymnasium.farama.org/introduction/basic_usage/
 https://gymnasium.farama.org/environments/classic_control/mountain_car/
 
 https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
+
+BEYOND RELU: CHEBYSHEV-DQN FOR ENHANCED DEEP Q-NETWORKS
+https://www.researchgate.net/publication/394789893_Beyond_ReLU_Chebyshev-DQN_for_Enhanced_Deep_Q-Networks
