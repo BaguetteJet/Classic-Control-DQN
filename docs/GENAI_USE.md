@@ -1,9 +1,23 @@
-What is a SupportsFloat?
+**Prompt:** What is a SupportsFloat?   
+**Response:** SupportsFloat is a Python typing protocol that represents any object that can be converted into a float.   
+**Usage:** Used for reward to convert to a float when adding total_reward.   
 
-SupportsFloat is a Python typing protocol that represents any object that can be converted into a float.
-Used for reward to convert to a float when adding total_reward
+**Prompt:** Why is memory randomly sampled?   
+**Response:** If you trained exclusively on the most recent transitions, your training samples would be highly correlated.   
+**Usage:** Used to understand code taken from Pytorch.   
 
-Why is memory randomly sampled?
+**Prompt:** How to get running avg in pandas and numpy?   
+**Response:**
+```python
+avg = np.mean(episode_rewards[-AVG_WINDOW:])
+avg = pd.Series(episode_rewards).rolling(window=AVG_WINDOW, min_periods=1).mean()
+```
+**Usage:** Used both plotting and tracking progress.
 
-If you trained exclusively on the most recent transitions, your training samples would be highly correlated.
-Used to understand code taken from Pytorch
+**Prompt:**  Can you suggest optimisation improvements for this training loop?   
+**Response:** Suggested to update parameters directly instead of repeatedly loading state_dict() and update weights every few steps instead of every single step.   
+**Usage:** Used both suggestions.
+
+**Prompt:** 
+**Response:** 
+**Usage:** 
