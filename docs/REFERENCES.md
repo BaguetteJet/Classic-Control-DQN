@@ -6,3 +6,7 @@ https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
 
 BEYOND RELU: CHEBYSHEV-DQN FOR ENHANCED DEEP Q-NETWORKS
 https://www.researchgate.net/publication/394789893_Beyond_ReLU_Chebyshev-DQN_for_Enhanced_Deep_Q-Networks
+
+EXAMPLE: Python DQN on Mountain Car v0
+https://github.com/MehdiShahbazi/DQN-Mountain-Car-Gymnasium
+- Always uses start state (optimistic)
