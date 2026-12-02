@@ -18,6 +18,10 @@ avg = pd.Series(episode_rewards).rolling(window=AVG_WINDOW, min_periods=1).mean(
 **Response:** Suggested to update parameters directly instead of repeatedly loading state_dict() and update weights every few steps instead of every single step.   
 **Usage:** Used both suggestions.
 
+**Prompt:** Create simple display tables for the following results format, bold min/max values when displaying.
+**Response:** Simple functions to display result tables.
+**Usage:** Used directly, slightly modified.
+
 **Prompt:** 
 **Response:** 
 **Usage:** 
