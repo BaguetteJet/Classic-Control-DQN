@@ -22,9 +22,13 @@ avg = pd.Series(episode_rewards).rolling(window=AVG_WINDOW, min_periods=1).mean(
 **Response:** Simple functions to display result tables.   
 **Usage:** Used directly, slightly modified.   
 
-**Prompt:** Review results methodology, suggest improvements.
-**Response:** Suggested to save results per run instead of aggregates. Pointed out that overall results should represent the divergence between seeded runs rather than all runs combined.
-**Usage:** Agreed with suggesting, verified and correct flaw.
+**Prompt:** Review results methodology, suggest improvements.   
+**Response:** Suggested to save results per run instead of aggregates. Pointed out that overall results should represent the divergence between seeded runs rather than all runs combined.   
+**Usage:** Agreed with suggesting, verified and correct flaw.   
+
+**Prompt:** How to save a gif of the trained model.
+**Response:** Simple example using PIL.
+**Usage:** Modified and implemented.
 
 **Prompt:** 
 **Response:** 
