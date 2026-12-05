@@ -2,7 +2,7 @@
 
 # Classic-Control-DQN
 
-*(put cool visual here)*
+![Demo agents](https://github.com/BaguetteJet/Classic-Control-DQN/releases/download/v2.0.1/demo_agents.gif)
 
 ## Introduction
 
