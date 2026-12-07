@@ -30,9 +30,9 @@ avg = pd.Series(episode_rewards).rolling(window=AVG_WINDOW, min_periods=1).mean(
 **Response:** Simple example using PIL.
 **Usage:** Modified and implemented.
 
-**Prompt:**  
-**Response:** 
-**Usage:** 
+**Prompt:**  How do I implement Boltzmann exploration based on this source in python  https://towardsdatascience.com/seven-exploration-strategies-in-reinforcement-learning-you-should-know-8eca7dec503b/
+**Response:** Gave me python formula for its implementation and explained how it uses temperature
+**Usage:** Combined with the existing search classes for its implementation
 
 **Prompt:** 
 **Response:** 

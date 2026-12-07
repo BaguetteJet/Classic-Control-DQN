@@ -10,3 +10,9 @@ https://www.researchgate.net/publication/394789893_Beyond_ReLU_Chebyshev-DQN_for
 EXAMPLE: Python DQN on Mountain Car v0
 https://github.com/MehdiShahbazi/DQN-Mountain-Car-Gymnasium
 - Always uses start state (optimistic)
+
+How to calculate t distributions
+https://stackoverflow.com/questions/17203403/student-t-confidence-interval-in-python
+
+where i found other exploration strategies
+https://towardsdatascience.com/seven-exploration-strategies-in-reinforcement-learning-you-should-know-8eca7dec503b/
