@@ -16,3 +16,9 @@ https://stackoverflow.com/questions/17203403/student-t-confidence-interval-in-py
 
 where i found other exploration strategies
 https://towardsdatascience.com/seven-exploration-strategies-in-reinforcement-learning-you-should-know-8eca7dec503b/
+
+mechanical energy reward shaping
+https://medium.com/data-science/open-ai-gym-classic-control-problems-rl-dqn-reward-functions-16a1bc2b007
+
+enviorment data of the enviroment
+https://github.com/Farama-Foundation/Gymnasium/blob/main/gymnasium/envs/classic_control/mountain_car.py
