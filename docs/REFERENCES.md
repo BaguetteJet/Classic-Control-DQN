@@ -22,3 +22,7 @@ https://medium.com/data-science/open-ai-gym-classic-control-problems-rl-dqn-rewa
 
 enviorment data of the enviroment
 https://github.com/Farama-Foundation/Gymnasium/blob/main/gymnasium/envs/classic_control/mountain_car.py
+
+replay buffers
+https://lazyprogrammer.me/what-is-the-replay-buffer-in-dqn-deep-q-learning/
+https://jaromiru.com/2016/11/07/lets-make-a-dqn-double-learning-and-prioritized-experience-replay/
