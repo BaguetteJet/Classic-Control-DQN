@@ -30,6 +30,10 @@ avg = pd.Series(episode_rewards).rolling(window=AVG_WINDOW, min_periods=1).mean(
 **Response:** Simple example using PIL.
 **Usage:** Modified and implemented.
 
+**Prompt:**  
+**Response:** 
+**Usage:** 
+
 **Prompt:** 
 **Response:** 
 **Usage:** 
