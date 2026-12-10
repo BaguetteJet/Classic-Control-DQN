@@ -26,3 +26,7 @@ https://github.com/Farama-Foundation/Gymnasium/blob/main/gymnasium/envs/classic_
 replay buffers
 https://lazyprogrammer.me/what-is-the-replay-buffer-in-dqn-deep-q-learning/
 https://jaromiru.com/2016/11/07/lets-make-a-dqn-double-learning-and-prioritized-experience-replay/
+
+Formulas for DQN Agent
+Week 11 CS4287-Lect_J-RL_Part_3-DQN_CC https://learn.ul.ie/d2l/le/content/91713/topics/files/download/1458007/DirectFileTopicDownload
+-Sutton and Barto. Reinforcement Learning: an Introduction, 2nd Edition. The MIT Press. 2018
