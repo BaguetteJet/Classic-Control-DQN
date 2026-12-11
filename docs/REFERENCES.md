@@ -36,3 +36,7 @@ Loshchilov and Hutter. Decoupled Weight Decay Regularization. ICLR. 2019
 
 Polyak averaging
 Lillicrap et al. Continuous control with deep reinforcement learning. ICLR. 2016
+
+Huber Loss
+https://docs.pytorch.org/docs/2.15/generated/torch.nn.HuberLoss.html
+
