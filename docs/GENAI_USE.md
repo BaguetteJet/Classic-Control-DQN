@@ -34,6 +34,6 @@ avg = pd.Series(episode_rewards).rolling(window=AVG_WINDOW, min_periods=1).mean(
 **Response:** Gave me python formula for its implementation and explained how it uses temperature
 **Usage:** Combined with the existing search classes for its implementation
 
-**Prompt:** 
-**Response:** 
-**Usage:** 
+**Prompt:** How do I implement PER based on this source, https://jaromiru.com/2016/11/07/lets-make-a-dqn-double-learning-and-prioritized-experience-replay/, explain how it works, and why does it sample already added transition is that not temporal correlation?
+**Response:** Gave me the basic python class needed to calculate PER and explained the questions I asked.
+**Usage:** Used for documenting and implementing PER in the final notebook
